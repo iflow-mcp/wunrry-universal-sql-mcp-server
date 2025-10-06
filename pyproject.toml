@@ -1,0 +1,14 @@
+[project]
+name = "gen-http-sql-mcp"
+version = "0.1.0"
+description = "A universal SQL MCP server supporting multiple database engines"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=2.11.3",
+    "mysql-connector-python>=9.4.0",
+    "psycopg2-binary>=2.9.0",
+    "pyodbc>=5.0.0",
+    "sqlalchemy>=2.0.0",
+    "python-dotenv>=1.0.0",
+]
